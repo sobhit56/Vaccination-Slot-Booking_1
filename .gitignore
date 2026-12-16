@@ -1,0 +1,9 @@
+
+# Java compiled files
+*.class
+
+# Runtime booking data
+bookings.txt
+
+# VS Code settings
+.vscode/
